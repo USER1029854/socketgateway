@@ -1,0 +1,41 @@
+{
+ "target": "0x3a23F943181408EAC424116Af7b7790c94Cb97a5",
+ "chain": "ethereum-mainnet",
+ "not_a_proxy": "EIP-1967 impl slot = 0x0",
+ "owner": "0xb0BBff6311b7F245761A7846d3Ce7B1b100C1836 (EOA)",
+ "routesCount": 447,
+ "controllerCount": 3,
+ "disabledRouteSentinel": "0x0f34a522ff82151c90679b73211955068fd854f1",
+ "disabled_routes": [
+  386,
+  406,
+  428,
+  431
+ ],
+ "hack_route": {
+  "id": 406,
+  "impl": "0xcc5fda5e3ca925bd0bb428c8b2669496ee43067e",
+  "name": "WrappedTokenSwapperImpl",
+  "added": "2024-01-13",
+  "disabled": "2024-01-16T19:25:47Z"
+ },
+ "gateway_balances": {
+  "USDC": 0,
+  "USDT": 0,
+  "WETH": 0,
+  "DAI": 0,
+  "WBTC": 1,
+  "ETH_wei": 221
+ },
+ "chains_assessed": [
+  "ethereum",
+  "polygon",
+  "arbitrum",
+  "optimism",
+  "base",
+  "avalanche",
+  "bsc"
+ ],
+ "live_wrapped_token_swapper_any_chain": false,
+ "verdict": "No finding clears the reachability gate; 2024 drain path closed."
+}
